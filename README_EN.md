@@ -64,7 +64,7 @@ The bottom-up pathway is the forward pass through the ResNet50 backbone. As an i
   <img src="./assets/bottom_up_drawio.png" width="520" alt="ResNet50 bottom-up pathway showing its stages and C2–C5 feature outputs" />
 </p>
 
-*Diagram 3. Components of each ResNet50 stage. Stride indicates the cumulative downsampling factor relative to the input. Zero padding is shown separately for clarity but is implemented within the 7×7 convolution.*
+*Diagram 3. Components of each ResNet50 stage.*
 
 Both the Conv Block and Identity Block (ID Block) use a main branch consisting of **Conv 1×1 → Conv 3×3 → Conv 1×1**, followed by addition with a shortcut branch and ReLU. A Conv Block uses a 1×1 convolution in the shortcut to match spatial dimensions or channel counts, whereas an ID Block preserves the shortcut unchanged. Experiment 09 uses FrozenBN for normalization in the backbone.
 
@@ -90,7 +90,7 @@ For object segmentation, the segmentation head receives P2–P5 features from FP
   <em>Segmentation head overview: four FPN levels are aligned to a common resolution, fused, and used to predict a class for every pixel. In this project, C = 7.</em>
 </p>
 
-Redrawn from Figure 3 of [Panoptic Feature Pyramid Networks](https://arxiv.org/abs/1901.02446), with C = 7 for this task.
+[Panoptic Feature Pyramid Networks](https://arxiv.org/abs/1901.02446), with C = 7 for this task.
 
 **a) Multi-scale feature processing**
 
