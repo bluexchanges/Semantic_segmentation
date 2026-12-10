@@ -121,9 +121,6 @@ Mask đầu ra xác định vùng ảnh thuộc từng lớp đồ vật. Khi hi
 </p>
 
 *Sơ đồ 6. Tạo mask phân đoạn bảy lớp và hiển thị kết quả trên ảnh gốc.*
-
-Các bản vẽ có thể mở lại bằng draw.io để chỉnh sửa: [Bottom-up](./assets/Bottom%20pathway.drawio.svg), [Top-down](./assets/Top-down%20pathway.drawio.svg), [Semantic head](./assets/Semantic%20Segmentation%20Head.drawio.svg), [Feature aggregation](./assets/Feature%20aggregation.drawio.svg) và [Pixel-wise prediction](./assets/Pixel-wise%20prediction.drawio.svg).
-
 ## V. Results
 
 Chúng tôi so sánh hai chế độ **head-only** và **full fine-tuning**, sử dụng checkpoint có validation mIoU cao nhất của mỗi lượt. Chất lượng cuối cùng được đánh giá trên **30 ảnh test nội bộ**, bao gồm background và bỏ qua nhãn 255. Validation được dùng để chọn checkpoint; tập test được dùng để báo cáo kết quả cuối cùng.
