@@ -121,9 +121,6 @@ The output mask identifies the image regions belonging to each object class. For
 </p>
 
 *Diagram 6. Generating a seven-class segmentation mask and displaying the result on the original image.*
-
-Editable draw.io diagrams: [Bottom-up](./assets/Bottom%20pathway.drawio.svg), [Top-down](./assets/Top-down%20pathway.drawio.svg), [Semantic head](./assets/Semantic%20Segmentation%20Head.drawio.svg), [Feature aggregation](./assets/Feature%20aggregation.drawio.svg), and [Pixel-wise prediction](./assets/Pixel-wise%20prediction.drawio.svg).
-
 ## V. Results
 
 We compare **head-only training** and **full fine-tuning**, using the checkpoint with the highest validation mIoU from each run. Final performance is evaluated on **30 internal test images**, including background and ignoring label 255. Validation is used for checkpoint selection, while the test set is used to report final performance.
