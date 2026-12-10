@@ -64,7 +64,7 @@ Bottom-up pathway là đường truyền thuận qua backbone ResNet50. Khi ản
   <img src="./assets/bottom_up_drawio.png" width="520" alt="Bottom-up pathway của ResNet50: các stage và đầu ra C2–C5" />
 </p>
 
-*Sơ đồ 3. Các thành phần của từng stage trong ResNet50. Stride là tỷ lệ giảm kích thước tích lũy so với input; zero padding được vẽ riêng để dễ theo dõi nhưng nằm trong Conv 7×7.*
+*Sơ đồ 3. Các thành phần của từng stage trong ResNet50.*
 
 Conv Block và Identity Block (ID Block) đều có nhánh chính **Conv 1×1 → Conv 3×3 → Conv 1×1**, kết hợp với nhánh shortcut rồi qua ReLU. Conv Block dùng tích chập 1×1 ở shortcut để khớp kích thước hoặc số kênh, còn ID Block giữ nguyên shortcut. Các lớp chuẩn hóa trong backbone của bản 09 là FrozenBN.
 
@@ -90,7 +90,7 @@ Trong bài toán phân đoạn đồ vật, segmentation head nhận các đặc
   <em>Tổng thể segmentation head: bốn mức FPN được đưa về cùng độ phân giải, hợp nhất rồi tạo dự đoán lớp cho từng pixel. Trong bài này, C = 7.</em>
 </p>
 
-Hình vẽ lại từ Figure 3, [Panoptic Feature Pyramid Networks](https://arxiv.org/abs/1901.02446), với C = 7 cho bài toán này.
+[Panoptic Feature Pyramid Networks](https://arxiv.org/abs/1901.02446), với C = 7 cho bài toán này.
 
 **a) Multi-scale feature processing**
 
