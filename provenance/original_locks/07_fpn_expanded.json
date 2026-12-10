@@ -1,0 +1,71 @@
+{
+  "config": {
+    "split_seed": 42,
+    "num_classes": 7,
+    "image_size": "native",
+    "batch_size": 8,
+    "drop_last": false,
+    "max_epochs": 50,
+    "patience": 10,
+    "min_delta": 0.001,
+    "head_type": "fpn",
+    "head_lr": 0.001,
+    "backbone_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "eta_min": 0.0,
+    "precision": "float32",
+    "amp": false,
+    "gradient_accumulation": 1,
+    "gradient_clipping": null,
+    "pretrained_weights": "IMAGENET1K_V1",
+    "num_workers": 0,
+    "deterministic": true,
+    "loss_backend": "cpu_cross_entropy_when_cuda_deterministic",
+    "resize_backend": "bilinear_cpu_autograd_when_cuda_deterministic",
+    "geometry": "original pixels; right/bottom pad to batch max multiple of 32",
+    "augmentation": "horizontal flip 0.5 only; no resize, random scale or crop",
+    "train_count": 700,
+    "batch_policy": "aspect-ratio buckets; complete epoch; max batch 8; remainder retained",
+    "protocol": "expanded_native_pilot_v1",
+    "device": "cpu",
+    "environment": {
+      "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+      "executable": "F:\\resnet18_voc_seg\\venv\\Scripts\\python.exe",
+      "platform": "Windows-10-10.0.26100-SP0",
+      "processor": "AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD",
+      "versions": {
+        "torch": "2.14.1",
+        "torchvision": "0.29.2",
+        "numpy": "2.2.6",
+        "Pillow": "12.3.0",
+        "matplotlib": "3.10.9",
+        "tqdm": "4.70.1"
+      },
+      "device": "cpu",
+      "cuda": null,
+      "cudnn": null,
+      "driver": null,
+      "cuda_available": false,
+      "gpu": null,
+      "vram_bytes": null,
+      "torch_threads": 8,
+      "deterministic": true,
+      "cudnn_benchmark": false,
+      "cublas_workspace": ":4096:8"
+    }
+  },
+  "source_hashes": {
+    "base_code": "07cf63a7723be007934d930f60596e3a5ba9f3b21de0f53cfd930da16651502e",
+    "expanded_code": "944b4a41cb25483b0e567b2c7d8902af3abbec82484f5e0d356db80159b239ea",
+    "pretrained": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "data": "ba4b6759c396a06a9be1019585dcd32a2720c781c8f68393b2ed95bf8dd823b1",
+    "train": "5cc165eaf1bb2e88907d4124d3836d455b375317d45d9ed50f5750211af8f6bd",
+    "val": "803f06342bd5799701887b9ef7839831575369643ae5375009f760820579bc16",
+    "test": "029dac945eb5ee1a1546b454670d3bbc4df4b33caec81f47543de80b4f62a70a"
+  }
+}

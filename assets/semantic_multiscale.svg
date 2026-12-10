@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1360" height="790" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1360 790" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1360" height="790"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-790)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1360" height="790" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="67.970703125" y="754.0" style="font-family: Arial, sans-serif; font-size: 24px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,1508) scale(1,-1)">Đầu vào FPN</text>
+			<text x="410.60546875" y="754.0" style="font-family: Arial, sans-serif; font-size: 24px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,1508) scale(1,-1)">Các nhánh semantic</text>
+			<text x="825.955078125" y="754.0" style="font-family: Arial, sans-serif; font-size: 24px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,1508) scale(1,-1)">Cùng tỷ lệ 1/4</text>
+			<text x="1131.3125" y="754.0" style="font-family: Arial, sans-serif; font-size: 24px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,1508) scale(1,-1)">Cộng</text>
+			<polygon points="116 715, 186 715, 164 665, 94 665" style="stroke: rgb(8%,46%,70%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,95%,96%); fill-rule: evenodd;"/>
+			<polygon points="821 715, 1001 715, 979 665, 799 665" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<path d="M 198,690 L 789,690 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="789 690, 779 694, 779 686" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="328.87744140625" y="709.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,1418) scale(1,-1)">Conv → ×2 → Conv → ×2 → Conv → ×2</text>
+			<text x="56.044921875" y="630.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,1260) scale(1,-1)">P5: 256 kênh, 1/32</text>
+			<text x="839.39453125" y="630.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,51%,31%); stroke:none;" transform="translate(0,1260) scale(1,-1)">128 kênh, 1/4</text>
+			<path d="M 1011,690 L 1146,690 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1146 690, 1136 694, 1136 686" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<circle cx="1160" cy="690" r="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,51%,31%); fill-rule: evenodd;"/>
+			<polygon points="103.5 570, 198.5 570, 176.5 520, 81.5 520" style="stroke: rgb(8%,46%,70%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,95%,96%); fill-rule: evenodd;"/>
+			<polygon points="821 570, 1001 570, 979 520, 799 520" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<path d="M 210.5,545 L 789,545 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="789 545, 779 549, 779 541" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="398.02978515625" y="564.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,1128) scale(1,-1)">Conv → ×2 → Conv → ×2</text>
+			<text x="56.044921875" y="485.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,970) scale(1,-1)">P4: 256 kênh, 1/16</text>
+			<text x="839.39453125" y="485.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,51%,31%); stroke:none;" transform="translate(0,970) scale(1,-1)">128 kênh, 1/4</text>
+			<path d="M 1011,545 L 1146,545 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1146 545, 1136 549, 1136 541" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<path d="M 1160,677 L 1160,559 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1160 559, 1164 569, 1156 569" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,51%,31%); fill-rule: evenodd;"/>
+			<circle cx="1160" cy="545" r="12" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 1153,545 L 1167,545 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 1160,552 L 1160,538 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="91 425, 211 425, 189 375, 69 375" style="stroke: rgb(8%,46%,70%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,95%,96%); fill-rule: evenodd;"/>
+			<polygon points="821 425, 1001 425, 979 375, 799 375" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<path d="M 223,400 L 789,400 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="789 400, 779 404, 779 396" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="467.18212890625" y="419.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,838) scale(1,-1)">Conv → ×2</text>
+			<text x="61.6064453125" y="340.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,680) scale(1,-1)">P3: 256 kênh, 1/8</text>
+			<text x="839.39453125" y="340.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,51%,31%); stroke:none;" transform="translate(0,680) scale(1,-1)">128 kênh, 1/4</text>
+			<path d="M 1011,400 L 1146,400 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1146 400, 1136 404, 1136 396" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<path d="M 1160,532 L 1160,414 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1160 414, 1164 424, 1156 424" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,51%,31%); fill-rule: evenodd;"/>
+			<circle cx="1160" cy="400" r="12" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 1153,400 L 1167,400 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 1160,407 L 1160,393 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="78.5 280, 223.5 280, 201.5 230, 56.5 230" style="stroke: rgb(8%,46%,70%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,95%,96%); fill-rule: evenodd;"/>
+			<polygon points="821 280, 1001 280, 979 230, 799 230" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,96%,95%); fill-rule: evenodd;"/>
+			<path d="M 235.5,255 L 789,255 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="789 255, 779 259, 779 251" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="495.488037109375" y="274.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,548) scale(1,-1)">Conv</text>
+			<text x="61.6064453125" y="195.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,390) scale(1,-1)">P2: 256 kênh, 1/4</text>
+			<text x="839.39453125" y="195.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,51%,31%); stroke:none;" transform="translate(0,390) scale(1,-1)">128 kênh, 1/4</text>
+			<path d="M 1011,255 L 1146,255 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1146 255, 1136 259, 1136 251" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<path d="M 1160,387 L 1160,269 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1160 269, 1164 279, 1156 279" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,51%,31%); fill-rule: evenodd;"/>
+			<circle cx="1160" cy="255" r="12" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 1153,255 L 1167,255 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 1160,262 L 1160,248 Z" style="stroke: rgb(14%,51%,31%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 1160,241 L 1160,98 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<path d="M 1160,98 L 1048,98 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1048 98, 1058 94, 1058 102" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="1190" y="196.0" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,392) scale(1,-1)">Conv 1×1</text>
+			<text x="1190" y="172.6" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,345) scale(1,-1)">128 → 7 kênh</text>
+			<text x="1190" y="149.2" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,298) scale(1,-1)">Bilinear ×4</text>
+			<polygon points="821 125, 1041 125, 1019 70, 799 70" style="stroke: rgb(14%,20%,27%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<text x="853.180419921875" y="89.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,178) scale(1,-1)">7 kênh, H × W</text>
+			<text x="815.263671875" y="38.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,76) scale(1,-1)">Argmax → mask H × W</text>
+			<text x="40" y="89.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,178) scale(1,-1)">Conv: 3×3 + GroupNorm + ReLU</text>
+			<text x="40" y="63.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,126) scale(1,-1)">×2: bilinear upsampling</text>
+			<text x="40" y="24.0" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(14%,51%,31%); stroke:none;" transform="translate(0,48) scale(1,-1)">Cộng 4 nhánh: vẫn 128 kênh.</text>
+		</g>
+	</g>
+</svg>

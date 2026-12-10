@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "mode": "head_only",
+  "seed": 42,
+  "epoch": 39,
+  "started_at": "2026-12-08T16:57:56.319934+00:00",
+  "best_epoch": 29,
+  "best_val_miou": 0.721794626499813,
+  "trainable_params": 4969095,
+  "attempted_epoch": 39,
+  "phase": "epoch_complete",
+  "elapsed_seconds": 19896.06258519995,
+  "updated_at": "2026-12-08T22:29:31.100290+00:00",
+  "stop_reason": "early_stopping",
+  "finished_at": "2026-12-08T22:29:31.103291+00:00"
+}

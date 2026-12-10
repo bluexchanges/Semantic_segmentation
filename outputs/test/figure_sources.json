@@ -1,0 +1,28 @@
+{
+  "split": "test",
+  "qualitative_ids": [
+    "2007_001149",
+    "2007_003451",
+    "2007_003778",
+    "2007_004166"
+  ],
+  "figure_sha256": "8ce9a5cdd71ebe085d38f3fb5c83970cfc18543434b4f46e143e006650cc7745",
+  "source_sha256": {
+    "01_raw_data\\VOCdevkit\\VOC2012\\JPEGImages\\2007_001149.jpg": "cdc2a7a2175d9f26b29d1c4cd97438252fef5f3cf9cc124ff6c9a3a5d2881eab",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2007_001149.png": "6d06deaac52f32dc77bbbc9482d0f37d92e9cf13d9bc1646bb470f5b02cafa96",
+    "09_semantic_fpn_coco\\report\\assets\\test_predictions\\head_only\\2007_001149_mask.png": "bc42053bbaf7b26a54e983d312aa2db9dd3394273789129668d3310accf36a0c",
+    "09_semantic_fpn_coco\\report\\assets\\test_predictions\\full_finetune\\2007_001149_mask.png": "911fa66ab480ed6a301c6c3219a1eb3544e0c10ba0f90d4967c1b0cfb2b8e5a1",
+    "01_raw_data\\VOCdevkit\\VOC2012\\JPEGImages\\2007_003451.jpg": "06793e59390ff4e7f7378eaa8fb7899cdef06333e64adce8e199769baf1249de",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2007_003451.png": "f5be4d7001555f5a27947d691824dd131756843b2c554f6136cc5b4f4e84359f",
+    "09_semantic_fpn_coco\\report\\assets\\test_predictions\\head_only\\2007_003451_mask.png": "262b63f817c1b3d5d2daeddca5453c25e22cd614e6dce9d1f6ffc715b6c37aab",
+    "09_semantic_fpn_coco\\report\\assets\\test_predictions\\full_finetune\\2007_003451_mask.png": "32d30de8aedfc4e20defbee5c5fa4de3adca1b272d111b015cba1f72f4910f4a",
+    "01_raw_data\\VOCdevkit\\VOC2012\\JPEGImages\\2007_003778.jpg": "14741e33b9571b266fe705e60a630a940af8da32193e37246263a5e9c73cbb4f",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2007_003778.png": "0edb7efd166c6e508f762547a711eb5d9eb5fe333038ac266d9d9bbae53fc9ed",
+    "09_semantic_fpn_coco\\report\\assets\\test_predictions\\head_only\\2007_003778_mask.png": "a92f9b3b09594985febd92bfb65d945a66e1fc66721b00d7747262d3d6521558",
+    "09_semantic_fpn_coco\\report\\assets\\test_predictions\\full_finetune\\2007_003778_mask.png": "2945b610ac674bac3de2ae47e6637f654013943e71a03b3b62adb00b4996f010",
+    "01_raw_data\\VOCdevkit\\VOC2012\\JPEGImages\\2007_004166.jpg": "8cf425b78eeb16d8d180b7f5b47cfbfa94f1896cae891e691bee330d68714932",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2007_004166.png": "f1766178f072e484fcd166fc7422e9c9d51c26743943488d14ef582195af7357",
+    "09_semantic_fpn_coco\\report\\assets\\test_predictions\\head_only\\2007_004166_mask.png": "2b9a2be73cd8352cc10c3c9dfa913fdcb01929ead440939767301ce492c72ef5",
+    "09_semantic_fpn_coco\\report\\assets\\test_predictions\\full_finetune\\2007_004166_mask.png": "fb3d14064c2f822642fed20bd7a8c9a0921e7a2cb2024f13fdab55a6c10843b5"
+  }
+}

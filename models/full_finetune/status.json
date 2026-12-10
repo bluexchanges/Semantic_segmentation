@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "mode": "full_finetune",
+  "seed": 42,
+  "epoch": 24,
+  "started_at": "2026-12-09T03:10:03.638723+00:00",
+  "best_epoch": 14,
+  "best_val_miou": 0.6911339828968609,
+  "trainable_params": 28424007,
+  "attempted_epoch": 24,
+  "phase": "epoch_complete",
+  "elapsed_seconds": 16577.450558400014,
+  "updated_at": "2026-12-09T03:46:23.541371+00:00",
+  "stop_reason": "early_stopping",
+  "finished_at": "2026-12-09T03:46:23.543374+00:00"
+}

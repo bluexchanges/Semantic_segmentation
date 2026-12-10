@@ -1,0 +1,41 @@
+{
+  "provenance": {
+    "mode": "head_only",
+    "seed": 42,
+    "split": "test",
+    "image_count": 30,
+    "checkpoint_sha256": "c77b08dffe444d1de284508072f9fba3be02d591463418caf16d51ddae3a4e8c",
+    "source_hashes": {
+      "base_code": "07cf63a7723be007934d930f60596e3a5ba9f3b21de0f53cfd930da16651502e",
+      "expanded_code": "944b4a41cb25483b0e567b2c7d8902af3abbec82484f5e0d356db80159b239ea",
+      "pretrained": "94f12ec85648629a724d8d93b3820aefad3cac0e2f72a8d2348edc79ddfe23b7",
+      "color_code": "eca8b5cf47627f105fab4a1508e6018a785b9b238f49087f389e9734a8bfa420",
+      "baseline_pretrained": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+      "official_assets": "cc6bcc954ec75ac7a2414cda35d1ae93c64e1b550c06181eab8cdc9c26b26a3c",
+      "semantic_code": "594cd5748313abafcd178064848523a746855d33f83708aa8f751ecc615be6f5"
+    },
+    "split_hashes": {
+      "train": "5cc165eaf1bb2e88907d4124d3836d455b375317d45d9ed50f5750211af8f6bd",
+      "val": "803f06342bd5799701887b9ef7839831575369643ae5375009f760820579bc16",
+      "test": "029dac945eb5ee1a1546b454670d3bbc4df4b33caec81f47543de80b4f62a70a"
+    },
+    "selected_by": "validation_miou",
+    "best_epoch": 29
+  },
+  "metrics": {
+    "iou": [
+      0.8778245045802258,
+      0.7382248106422252,
+      0.1289177812117014,
+      0.5296506655555799,
+      0.6601605683321553,
+      0.4522945562998751,
+      0.8343062003033507
+    ],
+    "miou": 0.6030541552750163,
+    "pixel_accuracy": 0.8597802932455026,
+    "valid": true,
+    "loss": 0.6755146165335143,
+    "valid_pixels": 5079771
+  }
+}

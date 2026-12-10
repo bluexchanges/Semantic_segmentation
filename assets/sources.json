@@ -1,0 +1,109 @@
+{
+  "dataset": "PASCAL VOC 2012; project-selected subset",
+  "figure": "Ground truth only; no model predictions",
+  "examples": [
+    {
+      "image_id": "2011_001412",
+      "width": 500,
+      "height": 375,
+      "image_sha256": "dd5b7dcfd82730604e35b5b0dd014d859730f4a10d65e50e86089bca9de9cc7e",
+      "raw_class_mask_sha256": "0481fa9a94c5ce2355e9333dcd0d7947d059eae9e77a482834f160d2fa465787",
+      "foreground_labels": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "image_id": "2007_007250",
+      "width": 500,
+      "height": 333,
+      "image_sha256": "1a09651393e3160bd5c05b91dfaa10c17d98e9d4ec206cb22d3ea242a712d172",
+      "raw_class_mask_sha256": "33d922f93d718e9da59d74e225386d6eaf94badf2adea67364ee53d7ee4315f8",
+      "foreground_labels": [
+        1,
+        6
+      ]
+    }
+  ],
+  "mapping": {
+    "0": "Background",
+    "1": "Bottle",
+    "2": "Chair",
+    "3": "Dining table",
+    "4": "Potted plant",
+    "5": "Sofa",
+    "6": "TV/Monitor"
+  },
+  "ignore_index": 255,
+  "overlay": "Original RGB: 0.45; class color: 0.55; ignore: magenta",
+  "figure_2": {
+    "file": "semantic_segmentation.png",
+    "title": "Semantic segmentation illustration",
+    "source_page": "https://www.ibm.com/think/topics/image-segmentation",
+    "source_image": "https://www.ibm.com/adobe/dynamicmedia/deliver/dm-aid--1eaa435e-e289-4699-b206-7d3ada5868d8/image-segmentation-diagram-semantic-4x.png?preferwebp=true",
+    "sha256": "4ef1f94c93b08bb0acddc8a78da2e160a7f94ba35d8f232bc011a4ca50a04894",
+    "scope": "General semantic segmentation illustration; not project model predictions; original image preserved"
+  },
+  "figure_3": {
+    "file": "bottom_up_resnet50.png",
+    "editable": "bottom_up_resnet50.svg",
+    "title": "ResNet50 bottom-up pathway",
+    "method_source": "https://arxiv.org/abs/1901.02446",
+    "method_section": "3.1 Model Architecture",
+    "implementation": "09_semantic_fpn_coco/semantic_model.py",
+    "provenance": "Original drawing from paper design and project code",
+    "generator": "draw_architecture.py"
+  },
+  "figure_4": {
+    "file": "top_down_lateral.png",
+    "editable": "top_down_lateral.svg",
+    "title": "FPN top-down pathway and lateral connections",
+    "method_source": "https://arxiv.org/abs/1901.02446",
+    "method_section": "3.1 Model Architecture",
+    "implementation": "09_semantic_fpn_coco/semantic_model.py",
+    "provenance": "Original drawing from paper design and project code",
+    "generator": "draw_architecture.py"
+  },
+  "figure_5": {
+    "file": "semantic_multiscale.png",
+    "editable": "semantic_multiscale.svg",
+    "title": "Semantic branch, seven-class adaptation",
+    "method_source": "https://arxiv.org/abs/1901.02446",
+    "method_section": "3.1 Model Architecture",
+    "implementation": "09_semantic_fpn_coco/semantic_model.py",
+    "provenance": "Original drawing from paper design and project code",
+    "generator": "draw_architecture.py"
+  },
+  "semantic_head_overview": {
+    "file": "semantic_head_paper.png",
+    "title": "Semantic segmentation branch overview",
+    "source_page": "https://arxiv.org/abs/1901.02446",
+    "source_figure": "Figure 3",
+    "provenance": "User-provided image; copied without modification",
+    "sha256": "b1654dba3c71ae1987771c5adf28444c7ade6396a5783015c77bdb88f8cce396",
+    "project_note": "C = 7 for experiment 09"
+  },
+  "experiment_09_results": {
+    "files": ["results_ab_learning_curves.png", "results_ab_learning_curves.svg", "results_ab_segmentation.png"],
+    "generator": "build_results.py",
+    "statistics": "results_statistics.json",
+    "split": "validation",
+    "seed": 42,
+    "source": "Saved experiment 09 histories, best-epoch class IoUs, VOC ground-truth masks and saved prediction masks",
+    "qualitative_ids": ["2007_000584", "2007_004476", "2008_000626", "2008_002066"],
+    "scope": "Original scientific figures from existing results; no model loading, training or test evaluation"
+  },
+  "experiment_09_test_predictions": {
+    "file": "results_ab_test_segmentation.png",
+    "exporter": "export_test_predictions.py",
+    "figure_generator": "build_results.py --test-figure",
+    "provenance": "test_predictions/provenance.json",
+    "split": "test",
+    "seed": 42,
+    "qualitative_ids": ["2007_001149", "2007_003451", "2007_003778", "2007_004166"],
+    "selection": "First four IDs in frozen test.txt, independent of predictions",
+    "verification": "Both models replayed the exact saved final-test metrics using the original test batching; no training"
+  }
+}

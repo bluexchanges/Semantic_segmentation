@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-segmentation-head"
+version = "1.0.0"
+description = "Experiment 09: ResNet50 Semantic FPN, VOC subset, paired head-only and full fine-tuning"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2,<3",
+    "torchvision>=0.17,<1",
+    "numpy>=1.26,<3",
+    "Pillow>=10,<13",
+    "matplotlib>=3.8,<4",
+    "tqdm>=4.66,<5",
+]
+
+[project.optional-dependencies]
+figures = ["reportlab>=4,<5", "pypdfium2>=4,<6"]
+
+[project.scripts]
+semantic-head = "semantic_segmentation_head.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

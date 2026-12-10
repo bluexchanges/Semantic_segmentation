@@ -1,0 +1,8 @@
+# Install the matched torch/torchvision CPU or CUDA wheels before this file.
+# The original experiment runs on CPU; see run.md.
+torch>=2.2,<3
+torchvision>=0.17,<1
+numpy>=1.26,<3
+Pillow>=10,<13
+matplotlib>=3.8,<4
+tqdm>=4.66,<5

@@ -1,0 +1,59 @@
+{
+  "mode": "head_only",
+  "seed": 42,
+  "baseline": null,
+  "semantic_fpn": {
+    "best_epoch": 29,
+    "val_miou": 0.721794626499813,
+    "val_iou": [
+      0.9254484328301659,
+      0.7834059095383487,
+      0.5956249955553027,
+      0.7563522805196731,
+      0.8313892703138926,
+      0.2732351514909956,
+      0.8871063452503124
+    ],
+    "val_loss": 0.29712062358319824,
+    "train_eval_miou": 0.9527767946514448,
+    "gap": 0.23098216815163186,
+    "epochs": 39,
+    "stop_reason": "early_stopping",
+    "elapsed_seconds": 19896.06258519995,
+    "trainable_params": 4969095
+  },
+  "delta_val_miou": null,
+  "source_hashes": {
+    "base_code": "07cf63a7723be007934d930f60596e3a5ba9f3b21de0f53cfd930da16651502e",
+    "expanded_code": "944b4a41cb25483b0e567b2c7d8902af3abbec82484f5e0d356db80159b239ea",
+    "pretrained": "94f12ec85648629a724d8d93b3820aefad3cac0e2f72a8d2348edc79ddfe23b7",
+    "color_code": "eca8b5cf47627f105fab4a1508e6018a785b9b238f49087f389e9734a8bfa420",
+    "baseline_pretrained": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "official_assets": "cc6bcc954ec75ac7a2414cda35d1ae93c64e1b550c06181eab8cdc9c26b26a3c",
+    "semantic_code": "594cd5748313abafcd178064848523a746855d33f83708aa8f751ecc615be6f5"
+  },
+  "split_hashes": {
+    "train": "5cc165eaf1bb2e88907d4124d3836d455b375317d45d9ed50f5750211af8f6bd",
+    "val": "803f06342bd5799701887b9ef7839831575369643ae5375009f760820579bc16",
+    "test": "029dac945eb5ee1a1546b454670d3bbc4df4b33caec81f47543de80b4f62a70a"
+  },
+  "checkpoint_sha256": "c77b08dffe444d1de284508072f9fba3be02d591463418caf16d51ddae3a4e8c",
+  "baseline_checkpoint_sha256": null,
+  "qualitative_ids": [
+    "2007_000584",
+    "2007_003541",
+    "2007_004476",
+    "2007_004948",
+    "2007_006477",
+    "2007_007250",
+    "2008_000626",
+    "2008_002066"
+  ],
+  "test_evaluated": false,
+  "recommendations": [
+    "No completed experiment 08 run exists for this mode; no cross-architecture gain is claimed.",
+    "Stopped after 10 epochs without an improvement above 0.001 over the significant reference. Merely increasing max epochs is not the proposed fix.",
+    "Inspect chair/sofa IoU, false foreground regions and object boundaries. If validation plateaus, try backbone LR 3e-5 as one separate experiment; if unstable, return to the initial R50-COCO configuration before another change.",
+    "This transfer trial jointly changes backbone, semantic decoder, COCO pretraining, input normalization and backbone BN policy. It cannot isolate the decoder's effect."
+  ]
+}

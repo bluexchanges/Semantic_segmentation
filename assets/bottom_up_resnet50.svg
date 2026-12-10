@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1340" height="345" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1340 345" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1340" height="345"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-345)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1340" height="345" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="479.9638671875" y="311.0" style="font-family: Arial, sans-serif; font-size: 26px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,622) scale(1,-1)">Bottom-up pathway — ResNet50</text>
+			<polygon points="45.5 205, 140.5 205, 118.5 115, 23.5 115" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<text x="58.646728515625" y="83.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,166) scale(1,-1)">Input</text>
+			<text x="39.236083984375" y="56.0" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,112) scale(1,-1)">3 × H × W</text>
+			<path d="M 145,160 L 340,160 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="340 160, 330 164, 330 156" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="215.4931640625" y="212.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,424) scale(1,-1)">Stem</text>
+			<text x="166.7080078125" y="187.0" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,374) scale(1,-1)">Conv 7×7, stride 2</text>
+			<text x="170.4697265625" y="163.6" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,327) scale(1,-1)">MaxPool, stride 2</text>
+			<polygon points="381 220, 541 220, 519 120, 359 120" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<polygon points="376 215, 536 215, 514 115, 354 115" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<polygon points="371 210, 531 210, 509 110, 349 110" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<text x="369.9560546875" y="264.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,528) scale(1,-1)">Stage 2 / layer1</text>
+			<text x="363.4560546875" y="237.0" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(32%,38%,45%); stroke:none;" transform="translate(0,474) scale(1,-1)">3 bottleneck blocks</text>
+			<text x="377.538330078125" y="83.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,166) scale(1,-1)">C2: 256 kênh</text>
+			<text x="397.50048828125" y="56.0" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,112) scale(1,-1)">H/4 × W/4</text>
+			<polygon points="641 210, 771 210, 749 130, 619 130" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<polygon points="636 205, 766 205, 744 125, 614 125" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<polygon points="631 200, 761 200, 739 120, 609 120" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<path d="M 549,160 L 601,160 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="601 160, 591 164, 591 156" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="614.9560546875" y="264.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,528) scale(1,-1)">Stage 3 / layer2</text>
+			<text x="608.4560546875" y="237.0" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(32%,38%,45%); stroke:none;" transform="translate(0,474) scale(1,-1)">4 bottleneck blocks</text>
+			<text x="622.538330078125" y="83.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,166) scale(1,-1)">C3: 512 kênh</text>
+			<text x="642.50048828125" y="56.0" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,112) scale(1,-1)">H/8 × W/8</text>
+			<polygon points="901 200, 1001 200, 979 140, 879 140" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<polygon points="896 195, 996 195, 974 135, 874 135" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<polygon points="891 190, 991 190, 969 130, 869 130" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<path d="M 779,160 L 861,160 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="861 160, 851 164, 851 156" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="859.9560546875" y="264.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,528) scale(1,-1)">Stage 4 / layer3</text>
+			<text x="853.4560546875" y="237.0" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(32%,38%,45%); stroke:none;" transform="translate(0,474) scale(1,-1)">6 bottleneck blocks</text>
+			<text x="861.69873046875" y="83.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,166) scale(1,-1)">C4: 1024 kênh</text>
+			<text x="876.93359375" y="56.0" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,112) scale(1,-1)">H/16 × W/16</text>
+			<polygon points="1158.5 191, 1233.5 191, 1211.5 149, 1136.5 149" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<polygon points="1153.5 186, 1228.5 186, 1206.5 144, 1131.5 144" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<polygon points="1148.5 181, 1223.5 181, 1201.5 139, 1126.5 139" style="stroke: rgb(78%,47%,9%); stroke-linecap: butt; stroke-width: 1.8; fill: rgb(97%,95%,94%); fill-rule: evenodd;"/>
+			<path d="M 1009,160 L 1118.5,160 Z" style="stroke: rgb(32%,38%,45%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<polygon points="1118.5 160, 1108.5 164, 1108.5 156" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,38%,45%); fill-rule: evenodd;"/>
+			<text x="1104.9560546875" y="264.0" style="font-family: Arial, sans-serif; font-size: 20px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,528) scale(1,-1)">Stage 5 / layer4</text>
+			<text x="1098.4560546875" y="237.0" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(32%,38%,45%); stroke:none;" transform="translate(0,474) scale(1,-1)">3 bottleneck blocks</text>
+			<text x="1106.69873046875" y="83.0" style="font-family: Arial, sans-serif; font-size: 21px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,166) scale(1,-1)">C5: 2048 kênh</text>
+			<text x="1121.93359375" y="56.0" style="font-family: Arial, sans-serif; font-size: 19px;fill: rgb(14%,20%,27%); stroke:none;" transform="translate(0,112) scale(1,-1)">H/32 × W/32</text>
+			<text x="286.77929687499994" y="18.0" style="font-family: Arial, sans-serif; font-size: 18px;fill: rgb(32%,38%,45%); stroke:none;" transform="translate(0,36) scale(1,-1)">H × W: kích thước input sau padding. Lấy C2–C5 trước global average pooling và lớp phân loại.</text>
+		</g>
+	</g>
+</svg>

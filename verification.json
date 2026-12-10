@@ -1,0 +1,16 @@
+{
+  "stage": "organized layout",
+  "syntax_parsed_files": 33,
+  "relocated_artifacts_hash_checked": 1625,
+  "all_archived_checkpoint_and_data_hashes_match": true,
+  "architecture_ast_unchanged": true,
+  "readmes_unchanged": true,
+  "prior_predictions_unchanged": true,
+  "old_folder_can_be_removed": true,
+  "training_started": false,
+  "prediction_started": false,
+  "runtime_tests_executed": false,
+  "previous_runtime_verification": "provenance/previous_verification.json",
+  "old_folder_removed": true,
+  "fixed_file_hashes_rechecked_after_removal": 1649
+}

@@ -1,0 +1,91 @@
+{
+  "requested_train_count": 700,
+  "actual_train_count": 700,
+  "eligible_real_trainval": 772,
+  "available_after_holdout": 712,
+  "duplicates_or_holdout_content_excluded": 0,
+  "kept_old_train": 140,
+  "split_seed": 42,
+  "stats": {
+    "train": {
+      "size": 700,
+      "image_counts": [
+        699,
+        162,
+        240,
+        141,
+        145,
+        169,
+        139
+      ],
+      "pixel_counts": [
+        92254430,
+        3201069,
+        4371566,
+        5659580,
+        2531041,
+        6534456,
+        3507260
+      ],
+      "void_pixels": 8607084
+    },
+    "val": {
+      "size": 30,
+      "image_counts": [
+        30,
+        9,
+        13,
+        8,
+        9,
+        6,
+        8
+      ],
+      "pixel_counts": [
+        3883176,
+        107785,
+        232749,
+        273274,
+        188619,
+        128779,
+        418244
+      ],
+      "void_pixels": 319874
+    },
+    "test": {
+      "size": 30,
+      "image_counts": [
+        30,
+        9,
+        13,
+        6,
+        11,
+        8,
+        5
+      ],
+      "pixel_counts": [
+        3780325,
+        120776,
+        285516,
+        212968,
+        150414,
+        428229,
+        101543
+      ],
+      "void_pixels": 420929
+    }
+  },
+  "source_policy": "VOC2012 official train+val, excluding fixed INTERNAL val/test IDs and exact photo duplicates",
+  "evaluation_policy": "Internal evaluation only; official VOC val has been used in training",
+  "old_split_hashes": {
+    "train": "20198e2418973ccaada931f8229fc251e54d95488739abf6eb0d52b0d3115bec",
+    "val": "803f06342bd5799701887b9ef7839831575369643ae5375009f760820579bc16",
+    "test": "029dac945eb5ee1a1546b454670d3bbc4df4b33caec81f47543de80b4f62a70a"
+  },
+  "split_hashes": {
+    "train": "5cc165eaf1bb2e88907d4124d3836d455b375317d45d9ed50f5750211af8f6bd",
+    "val": "803f06342bd5799701887b9ef7839831575369643ae5375009f760820579bc16",
+    "test": "029dac945eb5ee1a1546b454670d3bbc4df4b33caec81f47543de80b4f62a70a"
+  },
+  "source_index_sha256": "357d248f64700c412b5355f15fe73de2313cb40c17495c2b1fd8158c24db90bf",
+  "selected_data_sha256": "ba4b6759c396a06a9be1019585dcd32a2720c781c8f68393b2ed95bf8dd823b1"
+}

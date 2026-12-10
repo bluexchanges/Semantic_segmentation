@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-10",
+  "verification": {
+    "snapshot_files": 1700,
+    "all_sha256_match": true,
+    "train_images": 700,
+    "validation_images": 30,
+    "test_images": 30
+  },
+  "tests": {
+    "bundle_contracts_passed": 7,
+    "original_semantic_contracts_passed": 12,
+    "total_passed": 19
+  },
+  "isolation": {
+    "launch_from_other_working_directory": true,
+    "python_isolated_mode": true,
+    "vendored_sources_and_data_verified": true
+  },
+  "checkpoint_smoke_test": {
+    "image_id": "2007_001149",
+    "split": "test",
+    "modes": [
+      "head_only",
+      "full_finetune"
+    ],
+    "masks_and_overlays_match_archived_bytes": true,
+    "official_test_metrics_recomputed": false
+  },
+  "cached_test_cli": {
+    "head_only_miou": 0.6030541552750163,
+    "full_finetune_miou": 0.6210695119359383,
+    "provenance_validated": true
+  },
+  "training_started": false,
+  "notes": "Original completed A/B runs and training locks were copied unchanged. New-run environment migration is covered by contract tests; no new training/preflight was run."
+}

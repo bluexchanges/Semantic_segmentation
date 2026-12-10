@@ -1,0 +1,62 @@
+{
+  "model": "Detectron2 COCO Panoptic FPN R50 3x",
+  "paper": "https://arxiv.org/abs/1901.02446",
+  "model_zoo": "https://github.com/facebookresearch/detectron2/blob/main/MODEL_ZOO.md",
+  "license": "CC-BY-SA-3.0 (weights); Apache-2.0 (code)",
+  "source_commit": "120de07ce38535a4ad7de8b0d88112a6d4f693c5",
+  "checkpoint": {
+    "path": "model_final_c10459.pkl",
+    "url": "https://dl.fbaipublicfiles.com/detectron2/COCO-PanopticSegmentation/panoptic_fpn_R_50_3x/139514569/model_final_c10459.pkl",
+    "sha256": "94f12ec85648629a724d8d93b3820aefad3cac0e2f72a8d2348edc79ddfe23b7",
+    "md5": "c10459f9a8064e11c935f5d1feda1f3b",
+    "published_md5_prefix": "c10459",
+    "bytes": 184368384
+  },
+  "official_sources": [
+    {
+      "path": "official_source/MODEL_ZOO.md",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/MODEL_ZOO.md",
+      "sha256": "be14e51d7309c862c0a66fd73be8de1121050009aba8d4ed08886c981491d1f1"
+    },
+    {
+      "path": "official_source/LICENSE",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/LICENSE",
+      "sha256": "ceb78ee847e76f67a6a521a5732dc3373aed07eee003d738a572dc96705f08ff"
+    },
+    {
+      "path": "official_source/configs/COCO-PanopticSegmentation/panoptic_fpn_R_50_3x.yaml",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/configs/COCO-PanopticSegmentation/panoptic_fpn_R_50_3x.yaml",
+      "sha256": "ae1ef776147f192dee5295bfadc6458e9c8054c0aefa861c3823100f9b704071"
+    },
+    {
+      "path": "official_source/configs/COCO-PanopticSegmentation/Base-Panoptic-FPN.yaml",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/configs/COCO-PanopticSegmentation/Base-Panoptic-FPN.yaml",
+      "sha256": "fa10b79bb9365df18d89aa4208eda85d36c2629a93d02d3f7ab7b3dfffe89660"
+    },
+    {
+      "path": "official_source/configs/Base-RCNN-FPN.yaml",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/configs/Base-RCNN-FPN.yaml",
+      "sha256": "95306a7335903880e35b8c919a7daad1d8ce4b2c926a69506be1c7116a0799d7"
+    },
+    {
+      "path": "official_source/detectron2/config/defaults.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/detectron2/config/defaults.py",
+      "sha256": "3f0dc374811b83ab81c4d5bf0b8d7d6afb86c683a8a67aa9d46ea5a39cacd7f5"
+    },
+    {
+      "path": "official_source/detectron2/modeling/meta_arch/semantic_seg.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/detectron2/modeling/meta_arch/semantic_seg.py",
+      "sha256": "85d9d052a5c7ac72353f6628ef467bb37d5a5194235058aa63c9447f91815e7b"
+    },
+    {
+      "path": "official_source/detectron2/modeling/backbone/fpn.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/detectron2/modeling/backbone/fpn.py",
+      "sha256": "bbc82882c6c1e4500a193c803f931e77c99ce8e3abba9df5dfb8cf391c7b952b"
+    },
+    {
+      "path": "official_source/detectron2/modeling/backbone/resnet.py",
+      "url": "https://raw.githubusercontent.com/facebookresearch/detectron2/120de07ce38535a4ad7de8b0d88112a6d4f693c5/detectron2/modeling/backbone/resnet.py",
+      "sha256": "999f3471e04f9edce81c586cf58f5bebe3a99447a8f9ddb4d3a5236ead71af7b"
+    }
+  ]
+}

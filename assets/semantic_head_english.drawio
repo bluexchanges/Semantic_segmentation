@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" version="26.0.0" type="device">
+  <diagram id="semantic-head-en" name="Semantic Segmentation Head">
+    <mxGraphModel dx="1650" dy="930" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="930" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Semantic Segmentation Head" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=28;fontColor=#17212f;align=left;verticalAlign=middle;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="25" width="1450" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="fpn-heading" value="FPN feature maps" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#169fd3;align=left;verticalAlign=middle;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="92" width="370" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="branches-heading" value="Convolution and bilinear upsampling" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#17212f;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="92" width="580" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aligned-heading" value="Aligned feature maps" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#2fb44a;align=left;verticalAlign=middle;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="92" width="360" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="P5" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#169fd3;strokeWidth=2.2;fontFamily=Arial;fontSize=21;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="70" y="165.0" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5-size" value="256 channels · 1/32" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#17212f;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="222.0" width="210" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="aligned5" value="128 channels&lt;br&gt;1/4 resolution" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2fb44a;strokeWidth=2.2;fontFamily=Arial;fontSize=19;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="140" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="branch5" value="Conv → 2× → Conv → 2× → Conv → 2×" source="p5" target="aligned5" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4" value="P4" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#169fd3;strokeWidth=2.2;fontFamily=Arial;fontSize=21;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="70" y="295.0" width="230" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p4-size" value="256 channels · 1/16" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#17212f;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="372.0" width="280" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="aligned4" value="128 channels&lt;br&gt;1/4 resolution" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2fb44a;strokeWidth=2.2;fontFamily=Arial;fontSize=19;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="280" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="branch4" value="Conv → 2× → Conv → 2×" source="p4" target="aligned4" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p3" value="P3" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#169fd3;strokeWidth=2.2;fontFamily=Arial;fontSize=21;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="70" y="425.0" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-size" value="256 channels · 1/8" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#17212f;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="522.0" width="350" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="aligned3" value="128 channels&lt;br&gt;1/4 resolution" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2fb44a;strokeWidth=2.2;fontFamily=Arial;fontSize=19;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="420" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="branch3" value="Conv → 2×" source="p3" target="aligned3" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2" value="P2" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#169fd3;strokeWidth=2.2;fontFamily=Arial;fontSize=21;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="70" y="555.0" width="370" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-size" value="256 channels · 1/4" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#17212f;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="672.0" width="420" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="aligned2" value="128 channels&lt;br&gt;1/4 resolution" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2fb44a;strokeWidth=2.2;fontFamily=Arial;fontSize=19;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="560" width="360" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="branch2" value="Conv" source="p2" target="aligned2" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sum4" value="+" style="ellipse;aspect=fixed;perimeter=ellipsePerimeter;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#6b7280;strokeWidth=2;fontFamily=Arial;fontColor=#6b7280;fontSize=25;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1545" y="315" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sum3" value="+" style="ellipse;aspect=fixed;perimeter=ellipsePerimeter;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#6b7280;strokeWidth=2;fontFamily=Arial;fontColor=#6b7280;fontSize=25;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1545" y="455" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sum2" value="+" style="ellipse;aspect=fixed;perimeter=ellipsePerimeter;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#6b7280;strokeWidth=2;fontFamily=Arial;fontColor=#6b7280;fontSize=25;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1545" y="595" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="top-to-sum" value="" source="aligned5" target="sum4" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1560" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p4-to-sum" value="" source="aligned4" target="sum4" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sum4-to-sum3" value="" source="sum4" target="sum3" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3-to-sum" value="" source="aligned3" target="sum3" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sum3-to-sum2" value="" source="sum3" target="sum2" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2-to-sum" value="" source="aligned2" target="sum2" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sum-label" value="Element-wise sum" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontColor=#17212f;align=right;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1325" y="660" width="205" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="output" value="Pixel-wise class predictions&lt;br&gt;C channels · full resolution" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#3f4751;strokeWidth=2.2;fontFamily=Arial;fontSize=18;fontColor=#17212f;align=center;verticalAlign=middle;size=0.25;fixedSize=0;spacing=3;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="770" width="420" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="classifier-path" value="" source="sum2" target="output" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#6b7280;strokeWidth=1.8;fontFamily=Arial;fontSize=18;fontColor=#17212f;labelBackgroundColor=#ffffff;spacing=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1560" y="825" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="classifier-operations" value="1×1 Conv&lt;br&gt;Bilinear upsample ×4&lt;br&gt;Softmax" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontColor=#17212f;align=right;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="710" width="300" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="output-class-count" value="C = 7 in this experiment" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=16;fontColor=#17212f;align=center;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="887" width="420" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Conv: 3×3 convolution + GroupNorm + ReLU&lt;br&gt;2×: bilinear upsampling by a factor of 2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=17;fontColor=#17212f;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="817" width="800" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="reference" value="Adapted from the semantic branch of Panoptic FPN (Figure 3)." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontColor=#6b7280;align=left;verticalAlign=middle;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="884" width="840" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

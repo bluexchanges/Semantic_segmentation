@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "split_seed": 42,
+  "algorithm": "quota_reservation_greedy_v1",
+  "stats": {
+    "train": {
+      "size": 140,
+      "image_counts": [
+        140,
+        37,
+        53,
+        31,
+        33,
+        38,
+        32
+      ],
+      "pixel_counts": [
+        18629862,
+        613831,
+        636915,
+        1504562,
+        316844,
+        1022471,
+        812677
+      ],
+      "void_pixels": 1709838
+    },
+    "val": {
+      "size": 30,
+      "image_counts": [
+        30,
+        9,
+        13,
+        8,
+        9,
+        6,
+        8
+      ],
+      "pixel_counts": [
+        3883176,
+        107785,
+        232749,
+        273274,
+        188619,
+        128779,
+        418244
+      ],
+      "void_pixels": 319874
+    },
+    "test": {
+      "size": 30,
+      "image_counts": [
+        30,
+        9,
+        13,
+        6,
+        11,
+        8,
+        5
+      ],
+      "pixel_counts": [
+        3780325,
+        120776,
+        285516,
+        212968,
+        150414,
+        428229,
+        101543
+      ],
+      "void_pixels": 420929
+    }
+  },
+  "source_index_sha256": "3da8ef21bf3b63d40528dd5f63e143d7989eb2784a3782e845a358be398e034f",
+  "official_train_sha256": "aa623bd2c8ce4443a8aaae51c524c0eb165e8e44caf6aa9e3ad33d7b75a3ef20",
+  "selected_data_sha256": "8301722843aad81b2085b5e7ce0ed7c5c5ae93d510ac16341fdeed854fba5583",
+  "split_hashes": {
+    "train": "20198e2418973ccaada931f8229fc251e54d95488739abf6eb0d52b0d3115bec",
+    "val": "803f06342bd5799701887b9ef7839831575369643ae5375009f760820579bc16",
+    "test": "029dac945eb5ee1a1546b454670d3bbc4df4b33caec81f47543de80b4f62a70a"
+  }
+}

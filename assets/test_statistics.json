@@ -1,0 +1,99 @@
+{
+  "seed": 42,
+  "split": "test",
+  "image_count": 30,
+  "test_evaluated": true,
+  "test_pixel_counts": [
+    3780325,
+    120776,
+    285516,
+    212968,
+    150414,
+    428229,
+    101543
+  ],
+  "class_order": [
+    "Background",
+    "Bottle",
+    "Chair",
+    "Dining table",
+    "Potted plant",
+    "Sofa",
+    "TV/Monitor"
+  ],
+  "fwiou_method": "GT frequency-weighted IoU from saved final test class IoUs; ignore 255",
+  "metrics": {
+    "head_only": {
+      "iou": [
+        0.8778245045802258,
+        0.7382248106422252,
+        0.1289177812117014,
+        0.5296506655555799,
+        0.6601605683321553,
+        0.4522945562998751,
+        0.8343062003033507
+      ],
+      "miou": 0.6030541552750163,
+      "pixel_accuracy": 0.8597802932455026,
+      "valid": true,
+      "loss": 0.6755146165335143,
+      "valid_pixels": 5079771,
+      "fwiou": 0.7746273373232974,
+      "best_epoch": 29,
+      "checkpoint_sha256": "c77b08dffe444d1de284508072f9fba3be02d591463418caf16d51ddae3a4e8c"
+    },
+    "full_finetune": {
+      "iou": [
+        0.8673985841233718,
+        0.8105550045684209,
+        0.27258261712022913,
+        0.556351588843201,
+        0.6676523308417369,
+        0.29705554966606595,
+        0.8758909083885423
+      ],
+      "miou": 0.6210695119359383,
+      "pixel_accuracy": 0.858708788250494,
+      "valid": true,
+      "loss": 0.787637781969796,
+      "valid_pixels": 5079771,
+      "fwiou": 0.7657488057276749,
+      "best_epoch": 14,
+      "checkpoint_sha256": "4f3b47fbffbaf10e19ae2d3935659287a588d6b0b662c7eef8928a84247a29d9"
+    }
+  },
+  "source_sha256": {
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2007_001149.png": "6d06deaac52f32dc77bbbc9482d0f37d92e9cf13d9bc1646bb470f5b02cafa96",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2007_003451.png": "f5be4d7001555f5a27947d691824dd131756843b2c554f6136cc5b4f4e84359f",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2007_003778.png": "0edb7efd166c6e508f762547a711eb5d9eb5fe333038ac266d9d9bbae53fc9ed",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2007_004166.png": "f1766178f072e484fcd166fc7422e9c9d51c26743943488d14ef582195af7357",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2008_000273.png": "fb61877ccc8603f72b919181555fe4ea0850961eaf413e3c44e9c8e04ecad2b2",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2008_004259.png": "624f9fb047fe62584cf9907d9c3da1149ed3943dcbce39cdcfd87c625f39e51c",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2008_005342.png": "86099f0a097eaeee917511aa6d736b461f600e87a8b59a90bc7405052b142e04",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2008_005345.png": "b455bab863b98d713c0520026fb803de14289d44b8b56756927437947c98770a",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2008_006751.png": "0cb26db5d5311652778529142d33fbcc1b56ceb99cc9e4ec29d47b102155bd00",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2008_007142.png": "33c5c9d8d3c50526c2c2d82cbebe8d3258e325873be16c04e260fa4190f557f0",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2009_000635.png": "311585d5d7c8e5c74435595a24a42abd74855afe8c8c9a1db899493b95529308",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2009_001137.png": "58523d6af638f943ff4d61b712106c170ca327646cc1b5da96cd4c2fbbea8f25",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2009_002628.png": "a1cf8340eec31dfad35720b40c401469680f86b88394f3439318b93fa635bec3",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2009_002972.png": "406b0e29bd98fa066370a1fd9aafee8fb805ffe4c662bf87b53eddb3f3ba4446",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2009_004228.png": "703df127e93fd14e76b318f5b013c133da953c06119f1fc1eed7930c35d57346",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2009_004426.png": "d8677e6bcde5d74bc53dfffa2d82ccaa02b6edbe4066340f9e25b49d772f7808",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2009_004464.png": "fd5dbecc16699472bdf494bebf806795743b13658217c4e95df9d747c7c8af7c",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_000269.png": "d8953a4379157532920cffd04431daa26c114baceb1bc6275abaeed48c7da1d9",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_001849.png": "e4208224b3cc65a80d23ff1c0e97d9c7476b2a3b75c1629a3e92fc1f466819b9",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_002070.png": "d8449bee70fe45344550474985ec6363d5673dd3ad18ca3899a28c970400bf8c",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_003017.png": "9426a25e17e0f4a469e56af5015f72c4d45acc6429511d5d03e2b2c5bed5445d",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_003093.png": "71e316e8681918d7a820ad618f7989b27d0cd443a032f63eae435cf5c164e422",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_003665.png": "e83c20d97ab0e83923b0de9eb9e7a69e87ae7c834527e7224627cf5a04f702db",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_003717.png": "18f5b8842db581ce2cd21b9b6fa2815018262120cd522b51a9882f0e7b1ea931",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_004363.png": "c49d5122a1a5ed6c939bc8c20f386b88c75abd90e27997607d0cefae286875d4",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_005932.png": "9244c6b95d1e52cd0c8ca6f007951aab6bbed4de7b277faf6b6f7ef116c46fa0",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2010_005982.png": "696967a8976dd35dcbc50afaea813e66d1cbc9baf55d151e7297f43231d60649",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2011_000027.png": "731dc1c5635c5a10b6f73b22253b60ca59db8d00b489454017a0ac1ff23e19b0",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2011_000122.png": "ca232d958df8610f96831839e756b0f1f516bca64530f35de77fe6af4346c897",
+    "01_raw_data\\VOCdevkit\\VOC2012\\SegmentationClass\\2011_000713.png": "ccac948aa68df7f0b414720a10c49e1b60f9aac1280f7afba944a907d7877e05",
+    "09_semantic_fpn_coco\\test\\head_only\\metrics.json": "0795e791b589ff45e046a4a5f02f2fa08ef7139bbf4d16d76a99d0630e05daf2",
+    "09_semantic_fpn_coco\\test\\full_finetune\\metrics.json": "bae8be9b77f94ea14ecab30a8f48d14f78cdc64238751c73001796e94923be0a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "architecture": "src/semantic_segmentation_head/model.py",
+  "seed": 42,
+  "best_epochs": {
+    "head_only": 29,
+    "full_finetune": 14
+  },
+  "files": [
+    {
+      "path": "models/full_finetune/best.pt",
+      "bytes": 341718387,
+      "sha256": "4f3b47fbffbaf10e19ae2d3935659287a588d6b0b662c7eef8928a84247a29d9"
+    },
+    {
+      "path": "models/full_finetune/last.pt",
+      "bytes": 341721139,
+      "sha256": "69ba84a5c4db313657bc6a770fff39c72e680a76e5114506d66030244492bdee"
+    },
+    {
+      "path": "models/head_only/best.pt",
+      "bytes": 154038065,
+      "sha256": "c77b08dffe444d1de284508072f9fba3be02d591463418caf16d51ddae3a4e8c"
+    },
+    {
+      "path": "models/head_only/last.pt",
+      "bytes": 154040433,
+      "sha256": "6f84deb50e552451426fde8587f37d5f7c957815c22c900d34642cba12a9c7d3"
+    },
+    {
+      "path": "models/pretrained/model_final_c10459.pkl",
+      "bytes": 184368384,
+      "sha256": "94f12ec85648629a724d8d93b3820aefad3cac0e2f72a8d2348edc79ddfe23b7"
+    }
+  ]
+}
